@@ -1,0 +1,19 @@
+1. ZIP ni yangi C:\AI_Projects\Smart_Hotel_Review_Research_Assistant papkasiga oching.
+2. VS Code > File > Open Folder orqali shu papkani oching.
+3. Terminal:
+   python -m venv .venv
+   Set-ExecutionPolicy -Scope Process -ExecutionPolicy RemoteSigned
+   .\.venv\Scripts\Activate.ps1
+   python -m pip install -r requirements.txt
+   python -m unittest discover -v
+   python -m streamlit run app.py
+4. Sample data bilan boshlang: 242 sun'iy qator, 4 ta sun'iy hotel.
+5. Data quality va Sentiment & keywords bo'limlarini tekshiring.
+6. Export > Prepare Excel workbook > Download Excel workbook.
+7. Haqiqiy CSV uchun: Upload CSV / Excel > column mapping > Prepare dataset.
+   Rating scale ni to'g'ri tanlang. Inglizcha review uchun sentimentni ishga tushiring.
+8. Katta Kaggle datasetini faqat lokal kompyuterda ishlatish tavsiya etiladi:
+   python -m streamlit run app.py --server.maxUploadSize 300
+   Maksimal input qatorlari sozlamasini kerakli miqdorga oshiring.
+9. Dastur real saytlardan avtomatik scraping qilmaydi.
+   Ruxsatli datasetlarni ishlating, shaxsiy ma'lumotlarni ommaga chiqarmang.

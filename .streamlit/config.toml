@@ -1,0 +1,12 @@
+[theme]
+primaryColor="#087F82"
+backgroundColor="#FFFFFF"
+secondaryBackgroundColor="#EDF4F5"
+textColor="#183447"
+font="sans serif"
+
+[server]
+maxUploadSize=50
+
+[client]
+showErrorDetails="none"
